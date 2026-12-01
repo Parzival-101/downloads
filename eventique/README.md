@@ -5,11 +5,11 @@ Find events, get tickets, and check guests in with QR codes.
 **This is a test version in demo mode.** It shows sample events, sign-in is simulated and nothing you
 enter is saved. No ticket from it is real. It has had automated tests only and does not update itself.
 
-## Download 2.1.1 (about 20 MB)
+## Download 2.4.0 (about 20 MB)
 
 | Device | File |
 | --- | --- |
-| Android 7.0 or newer | [Eventique-Nepal-2.1.1-Android.apk](https://github.com/Parzival-101/downloads/releases/download/eventique-v2.1.0/Eventique-Nepal-2.1.1-Android.apk) |
+| Android 7.0 or newer | [Eventique-Nepal-2.4.0-Android.apk](https://github.com/Parzival-101/downloads/releases/download/eventique-v2.1.0/Eventique-Nepal-2.4.0-Android.apk) |
 
 ## Install
 
