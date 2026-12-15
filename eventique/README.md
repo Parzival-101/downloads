@@ -1,4 +1,4 @@
-﻿# Eventique Nepal (Android)
+# Eventique Nepal (Android)
 
 Find events, get tickets, and check guests in with QR codes.
 
@@ -6,13 +6,13 @@ Find events, get tickets, and check guests in with QR codes.
 stored there. Paid tickets are paid to Eventique Nepal with its Fonepay QR, shown in the app, and Eventique's team
 confirms them. It has had automated tests only, has not been tried on many phones, and does not update itself.
 
-Version 2.9.1 is needed to book tickets: older copies can no longer book or upload receipts.
+Version 2.9.1 or newer is needed to book tickets: older copies can no longer book or upload receipts.
 
-## Download 2.9.1 (about 31 MB)
+## Download 2.9.2 (about 31 MB)
 
 | Device | File |
 | --- | --- |
-| Android 7.0 or newer | [Eventique-Nepal-2.9.1-Android.apk](https://github.com/Parzival-101/downloads/releases/download/eventique-v2.1.0/Eventique-Nepal-2.9.1-Android.apk) |
+| Android 7.0 or newer | [Eventique-Nepal-2.9.2-Android.apk](https://github.com/Parzival-101/downloads/releases/download/eventique-v2.1.0/Eventique-Nepal-2.9.2-Android.apk) |
 
 ## Install
 
