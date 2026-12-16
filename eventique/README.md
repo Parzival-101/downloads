@@ -8,7 +8,7 @@ confirms them. It has had automated tests only, has not been tried on many phone
 
 Version 2.9.1 or newer is needed to book tickets: older copies can no longer book or upload receipts.
 
-## Download 2.9.2 (about 31 MB)
+## Download 2.9.2 (about 20 MB)
 
 | Device | File |
 | --- | --- |
